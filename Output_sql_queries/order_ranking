@@ -1,0 +1,14 @@
+"first_name","last_name","order_id","total_amount","order_rank"
+"Rahul","Sharma",1,79999.00,1
+"Rahul","Sharma",11,12000.00,2
+"Priya","Verma",12,3000.00,1
+"Priya","Verma",2,899.00,2
+"Amit","Singh",3,4999.00,1
+"Amit","Singh",13,2200.00,2
+"Sneha","Gupta",4,3499.00,1
+"Rohan","Patel",5,12499.00,1
+"Anjali","Mehta",6,799.00,1
+"Karan","Yadav",7,68999.00,1
+"Neha","Joshi",8,1199.00,1
+"Vikas","Mishra",9,2999.00,1
+"Pooja","Reddy",10,8999.00,1

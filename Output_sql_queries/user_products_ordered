@@ -1,0 +1,16 @@
+"first_name","last_name","order_id","product_name","quantity","total_price"
+"Rahul","Sharma",1,"iPhone 15",1,79999.00
+"Priya","Verma",2,"Python Programming",1,899.00
+"Amit","Singh",3,"Running Shoes",1,4999.00
+"Sneha","Gupta",4,"Bluetooth Speaker",1,3499.00
+"Rohan","Patel",5,"Air Purifier",1,12499.00
+"Anjali","Mehta",6,"Men T-Shirt",1,799.00
+"Karan","Yadav",7,"iPhone 15",1,68999.00
+"Neha","Joshi",8,"Data Science Handbook",1,1199.00
+"Vikas","Mishra",9,"Women Jacket",1,2999.00
+"Pooja","Reddy",10,"Microwave Oven",1,8999.00
+"Rahul","Sharma",1,"Bluetooth Speaker",2,6998.00
+"Amit","Singh",3,"Men T-Shirt",3,2397.00
+"Rohan","Patel",5,"Galaxy S24",1,74999.00
+"Karan","Yadav",7,"Running Shoes",2,9998.00
+"Pooja","Reddy",10,"Data Science Handbook",2,2398.00
